@@ -44,13 +44,13 @@ manifest:
     # ── 既存モジュール ──
     - name: zmk-pmw3610-driver
       remote: badjeff
-      revision: zmk-0.3
+      revision: main
     - name: zmk-driver-paw3222
       remote: sekigon-gonnoc
       revision: main
     - name: zmk-rgbled-widget
       remote: caksoylar
-      revision: v0.3
+      revision: main
     - name: zmk-input-processor-keybind
       remote: zettaface
       revision: main
