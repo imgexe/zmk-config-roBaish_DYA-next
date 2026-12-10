@@ -40,5 +40,7 @@ include:
     artifact-name: mona2_r-logging
   - board: xiao_ble//zmk
     shield: mona2_l rgbled_adapter
+    artifact-name: mona2_l
   - board: xiao_ble//zmk
     shield: settings_reset
+    artifact-name: settings_reset
